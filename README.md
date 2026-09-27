@@ -79,13 +79,13 @@ Healthcare-PowerBI-Dashboard/
 
 ### Healthcare Patient Analytics
 
-![Healthcare Patient Analytics](Healthcare_Patient_Analytics_Page1.png)
+![Healthcare Patient Analytics](Healthcare_Patient_Analytics_Page1.png.png)
 
 ---
 
 ### Disease & Health Risk Analysis
 
-![Disease & Health Risk Analysis](Disease_Health_Risk_Analysis_Page2.png)
+![Disease & Health Risk Analysis](Disease_Health_Risk_Analysis_Page2.png.png)
 
 ---
 
