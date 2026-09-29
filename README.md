@@ -85,7 +85,7 @@ Healthcare-PowerBI-Dashboard/
 
 ### Disease & Health Risk Analysis
 
-![Disease & Health Risk Analysis](Disease_Health_Risk_Analysis_Page2.png.png)
+![Disease & Health Risk Analysis](Disease_Health_Risk_Analytics_Page 2.png.png)
 
 ---
 
